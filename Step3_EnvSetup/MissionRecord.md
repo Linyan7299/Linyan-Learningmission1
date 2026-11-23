@@ -16,4 +16,4 @@
 
 ## 三、运行示例
 
-![man说明书示意图]（D:\code\Linyan-Learningmission1\Step3_EnvSetup\man.png）
+![man说明书示意图](man.png)
